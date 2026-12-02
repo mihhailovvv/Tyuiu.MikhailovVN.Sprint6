@@ -181,7 +181,7 @@
 
         #endregion
 
-        private GroupBox groupBox;
+        private GroupBox groupBox1;
         private GroupBox groupBox2;
         private Label textBoxVarXName_MVN;
 
