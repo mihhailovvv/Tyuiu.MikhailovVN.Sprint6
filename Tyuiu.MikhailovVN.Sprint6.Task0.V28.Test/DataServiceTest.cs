@@ -11,7 +11,7 @@ namespace Tyuiu.MikhailovVN.Sprint6.Task0.V28.Test
             int x = 3;
             double res = ds.Calculate(x);
             double wait = 169.89;
-            Assert.AreEqual(wait, res);3
+            Assert.AreEqual(wait, res);
         }
     }
 }
