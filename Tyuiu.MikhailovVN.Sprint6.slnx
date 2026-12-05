@@ -4,6 +4,11 @@
     <Project Path="Tyuiu.MikhailovVN.Sprint6.Task0.V28.Test/Tyuiu.MikhailovVN.Sprint6.Task0.V28.Test.csproj" />
     <Project Path="Tyuiu.MikhailovVN.Sprint6.Task0.V28/Tyuiu.MikhailovVN.Sprint6.Task0.V28.csproj" Id="c3577a93-2023-409c-9faf-cb39900619b5" />
   </Folder>
+  <Folder Name="/Task2/">
+    <Project Path="Tyuiu.MikhailovVN.Sprint6.Task2.V28.Lib/Tyuiu.MikhailovVN.Sprint6.Task2.V28.Lib.csproj" Id="650393a8-a3a1-4d96-89eb-3a16ba8b7f43" />
+    <Project Path="Tyuiu.MikhailovVN.Sprint6.Task2.V28.Test/Tyuiu.MikhailovVN.Sprint6.Task2.V28.Test.csproj" Id="7105abf9-2a6e-4212-9f0f-93119626536f" />
+    <Project Path="Tyuiu.MikhailovVN.Sprint6.Task2.V28/Tyuiu.MikhailovVN.Sprint6.Task2.V28.csproj" Id="9fc99fe9-7736-4835-8bf1-6e0befac3168" />
+  </Folder>
   <Folder Name="/Task1/">
     <Project Path="Tyuiu.MikhailovVN.Sprint6.Task1.V22.Lib/Tyuiu.MikhailovVN.Sprint6.Task1.V22.Lib.csproj" />
     <Project Path="Tyuiu.MikhailovVN.Sprint6.Task1.V22.Test/Tyuiu.MikhailovVN.Sprint6.Task1.V22.Test.csproj" />
