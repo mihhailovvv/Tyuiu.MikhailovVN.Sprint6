@@ -14,4 +14,19 @@
     <Project Path="Tyuiu.MikhailovVN.Sprint6.Task1.V22.Test/Tyuiu.MikhailovVN.Sprint6.Task1.V22.Test.csproj" />
     <Project Path="Tyuiu.MikhailovVN.Sprint6.Task1.V22/Tyuiu.MikhailovVN.Sprint6.Task1.V22.csproj" />
   </Folder>
+  <Folder Name="/Task3/">
+    <Project Path="Tyuiu.MikhailovVN.Sprint6.Task3.V19.Lib/Tyuiu.MikhailovVN.Sprint6.Task3.V19.Lib.csproj" Id="d01ad42a-b25e-4340-b2d9-48a6f2a19492" />
+    <Project Path="Tyuiu.MikhailovVN.Sprint6.Task3.V19.Test/Tyuiu.MikhailovVN.Sprint6.Task3.V19.Test.csproj" Id="1b36befd-5f77-441b-8d02-5bfdba152114" />
+    <Project Path="Tyuiu.MikhailovVN.Sprint6.Task3.V19/Tyuiu.MikhailovVN.Sprint6.Task3.V19.csproj" Id="700ff98c-2df9-48b9-904b-e82a4657c2a6" />
+  </Folder>
+  <Folder Name="/Task4/">
+    <Project Path="Tyuiu.MikhailovVN.Sprint6.Task4.V29.Lib/Tyuiu.MikhailovVN.Sprint6.Task4.V29.Lib.csproj" Id="b190b975-0cf3-46c1-b811-45b3e521220b" />
+    <Project Path="Tyuiu.MikhailovVN.Sprint6.Task4.V29.Test/Tyuiu.MikhailovVN.Sprint6.Task4.V29.Test.csproj" Id="da600210-ba6a-4d5b-913b-73a5978a15c7" />
+    <Project Path="Tyuiu.MikhailovVN.Sprint6.Task4.V29/Tyuiu.MikhailovVN.Sprint6.Task4.V29.csproj" Id="5c6bdacd-b912-41f6-9cd5-e2b270677e11" />
+  </Folder>
+  <Folder Name="/Task5/">
+    <Project Path="Tyuiu.MikhailovVN.Sprint6.Task5.V2.Lib/Tyuiu.MikhailovVN.Sprint6.Task5.V2.Lib.csproj" Id="93a6a331-99d8-4ab7-9568-86a234b1d30c" />
+    <Project Path="Tyuiu.MikhailovVN.Sprint6.Task5.V2.Test/Tyuiu.MikhailovVN.Sprint6.Task5.V2.Test.csproj" Id="23b6afe9-de88-47e8-8e36-e69b3ad89a84" />
+    <Project Path="Tyuiu.MikhailovVN.Sprint6.Task5.V2/Tyuiu.MikhailovVN.Sprint6.Task5.V2.csproj" Id="ce2e9af3-ca60-4e4d-a2f9-9893f94de96e" />
+  </Folder>
 </Solution>
