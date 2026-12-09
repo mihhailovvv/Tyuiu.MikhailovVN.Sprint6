@@ -1,0 +1,185 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!--
+    Microsoft ResX Schema
+
+    Version 2.0
+
+    The primary goals of this format is to allow a simple XML format
+    that is mostly human readable. The generation and parsing of the
+    various data types are done through the TypeConverter classes
+    associated with the data types.
+
+    Example:
+
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+
+    There are any number of "resheader" rows that contain simple
+    name/value pairs.
+
+    Each data row contains a name, and value. The row also contains a
+    type or mimetype. Type corresponds to a .NET class that support
+    text/value conversion through the TypeConverter architecture.
+    Classes that don't support this are serialized and stored with the
+    mimetype set.
+
+    The mimetype is used for serialized objects, and tells the
+    ResXResourceReader how to depersist the object. This is currently not
+    extensible. For a given mimetype the value must be set accordingly:
+
+    Note - application/x-microsoft.net.object.binary.base64 is the format
+    that the ResXResourceWriter will generate, however the reader can
+    read any of the formats listed below.
+
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="buttonOpenFile_MVN.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABGdBTUEAAK/INwWK6QAAABl0RVh0U29m
+        dHdhcmUAQWRvYmUgSW1hZ2VSZWFkeXHJZTwAAAKxSURBVDhPhZLdaxRXGIf3ttA/xVzZxBsFKb3wJhS0
+        SQuC9qIgBQULgaLQJppmVZTUzaahpCTqRb2wBUFz1Q0t+Wp1k2g2Gnd3sm72Y2a/bLvJzM7Hnpk5j8zE
+        BSWiFw/nwHl/z3nPy4kAkbcxtdBg4q8KYwk15PTNlHlmes06ObGifHxu8fuDp+59ENTtCXaY+FNDAnXD
+        p2H41HSPclNQ1QWXEw36Rh7fP/T1zId7gh3iCZX/TMlS3uOfgst8rs3MExOjLVksCeJz/3Lku4X4nmCH
+        oO1tS7Ja8lgtezzYEsxmbZ7XTV4YAsNxOTaclHuCrwt2bMm65pFSPVZKLovP2yTSFndTBmpT8MWlFRnJ
+        zny0Vpw/IUoLX77GSRFLqOg2bFRlSErzSRYEi/l22ElV9/k8ECj3exwpfQhGJgN297E/VLZDATyr+jyt
+        +KypHsvlYB6CmiHpjwaCu93b0rNx1FHMfAyzcAOr+DtHf0iyY0O2DpuN3TVdhXUNlkuEZ30jyzKi3OnR
+        fbGDmR+nlYtTn/0KZbz7vTQtl77hoIPfuoVr1ajOnqV0p4/Cr728eBijaQh86eP5vELiehJfylBQ05v0
+        X3hERLl9QITv9x3wLfBMpGfQUiexK5NYlV8wtSlMbZqWdgPHUELB/y2fz4aS7Yhyq6ctPQtHG8fR4q+I
+        Ud+MU07Hya3HST+6zuMH1/h7LsqzzMNQ8MnAUu3YYHInokz2OL7QcSqBYAxHu45TvopdimIXB7Hy32Ll
+        TtPKnsDY+BRXXwkFnf8SUca7bSmauzerP+KUr2AXL2JvncfKf4O5eYpW5jjG01701GFcPfmmIDu63xXb
+        Oaziz1iFn7C2xjDzo5i5K7SUEVrZIYz0eYyNAfQnZ3Ea828KMtF9qczlLjtzqcsO13fRqYnuS3UELwEa
+        /TtqDMQESAAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <metadata name="toolTip_MVN.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>399, 17</value>
+  </metadata>
+  <data name="buttonDone_MVN.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABGdBTUEAAK/INwWK6QAAABl0RVh0U29m
+        dHdhcmUAQWRvYmUgSW1hZ2VSZWFkeXHJZTwAAAJ+SURBVDhPpZBpSFRRGECfFEm/oh8SIigSQVFBhmJk
+        RiDZRkSEBJpWmrZYSiHWYC4ppqmllhtlYzqJpg6G1lAiLZYLLsEUFGUiJunopD1x9vHNCccl6REE/TgX
+        7sc9h8snAML/4Dwcgxps76uwasux9JVi7r6NqSMPY1smhpcpGFoSmdLEITZFI6rDkQWkr03gsMlwSDaY
+        ZWEm2ZisPSIPmHpLQbLisItzzIhI9kkk+895Zu8iDsnMhGq/PGDsuoNkHsI6XodVp8Iyeh/L9xLMwwWY
+        h7IxDaZhHLiMfaoLvXKXPGBoz0MyD2DRVc3LxZiH8zEPZWEaTHXKhv4L2MW3jJf5ywPicwUzpn4so+VL
+        5OsYB1MwDiQ6ZcPnU9jFV4wVbZIHJjUXMWiViN1XEDsvIXbEMfHixLx83ikn1mwnusIHXf5aeUCvjkB8
+        k8HM9AdmprXYJpqYaA3D8GVWjmT6YyhxKl+uNYdytGy9PPCjIRy9OgR94x6sYw3YxtXEVwcS/3AbZ6t8
+        iVJu4WpjCHU9hSTUH2J3/hp7YO5ql98/qA/HMvyEkYqtjNUHYBmrJVblz+N3Jaj7ipxibU8BBa0JVHbm
+        cKY6GL8sV/vmDBeXuUBNCNYRDVPaYnQ1B9A3hhJV4eOUb7XEc+NZLJmaGNKaT5L+9DRlbRkce7CDdamC
+        1RkYVx1Epwxm9O5ORor9+JbnSdi9DTzqLqC66yaVHTko27PJ1JyjtC2dmOq9eCcLnzwUwsrFZfzJ4VJv
+        aV+hhxSU7yYF5K6SIiq2U/I6jUhVMF7JgtZdIbgu7uBf2Jjhoj9eGYRXktDrrhBWLMxlD/+Gd7Kg90xa
+        hptCWL50/gsfbfcvy0Dx8wAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="buttonSaveFile_MVN.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABGdBTUEAAK/INwWK6QAAABl0RVh0U29m
+        dHdhcmUAQWRvYmUgSW1hZ2VSZWFkeXHJZTwAAAJmSURBVDhPfZPdS1NxGMelv2QXXXXRRTddp+O0nZ08
+        tuEaWxzwnC3mUjNkBRG9gOU4i4Xo9IQvc7hlaQi5NyJC6KKIMDNfpm5OK5kKus1t4BrkN85vTjRXFx/4
+        XTzfz/e5eH5VAKpkJEFxRhIUqECmPFMJOXhOEhQT8rDPfh776TBysQcE+e1tOVsW+SVBoaskWIsFbu6v
+        T97D6kAtfqdCyMzZCfI70afBWrAFq4HmX5KgyFUSYH3yPhITjVjuoxHvVSLeU4N4TzXi7mrE3BewMHgZ
+        iYkmskllwbu7WBm3ID7GY/kFh6WRq8eIerRYHOb/Lfj59g5iow1Y8hsRHdKRwN/8V/DjzS3StOgzEMH8
+        oA4vnQ3wOszwdpgx9FiAp6MRD600bDabaLVaRYvFIvI8LxDB90gbosNXSuGBOkw/0+JVtx2FQgHZbPYE
+        u7u7yOfzRY7j2olgLdRK1lzor8OcVIspN4vRzjYyGIlEEA6HDwmFQoRUKlU0Go0lwWqgGfP9dZiVajHT
+        rcHnTgYjrlYi2NraImxubh6ysbGBnZ2dol6vLwkSr69jtvcSvnVp8PWpCp+e0PA7bxDB0dZgMHiILNDp
+        dCVBfLwRM100CX9xUvjouIhhRxMymcyx1qPIApZlDwRjVky7SuGpjhp8aFfC+8hKBEdbywQCASJgGIYI
+        3kf98gFZsPTcjEUfjxkPD5/LjnQ6faI5mUwStre3i2q1mghoSVBMH3wYgls4DUebAXt7e2SLSuRyuSJF
+        Ue3HrqoMx3GnTCbTbYPBINbX14tarVZkWVZkGEakaVpUqVQiRVGiUqm89gcg38whtz3NbQAAAABJRU5E
+        rkJggg==
+</value>
+  </data>
+  <data name="labelTask_MVN.Text" xml:space="preserve">
+    <value>Дан файл InPutFileTask7V30.csv в котором хранится матрица целочисленных значений. Загрузить файл через openFileDialog в объект dataGridViewIn. Изменить в первом столбце значения не равные 4 на 8. Результат вывести в объект dataGridViewOut. Сохранить результат в файл OutPutFileTask7.csv через saveFileDialog.</value>
+  </data>
+  <metadata name="openFileDialogTask_MVN.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+  <metadata name="saveFileDialogMatrix_MVN.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>205, 17</value>
+  </metadata>
+</root>
