@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+
             components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormMain));
             buttonOpenFile_MVN = new Button();
@@ -93,6 +94,7 @@
             // 
             // buttonHelp_MVN
             // 
+            buttonHelp_MVN.Anchor = AnchorStyles.Top | AnchorStyles.Right;
             buttonHelp_MVN.BackColor = Color.DodgerBlue;
             buttonHelp_MVN.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
             buttonHelp_MVN.ForeColor = Color.White;
@@ -107,6 +109,7 @@
             // 
             // groupBoxTask_MVN
             // 
+            groupBoxTask_MVN.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
             groupBoxTask_MVN.Controls.Add(labelTask_MVN);
             groupBoxTask_MVN.Location = new Point(12, 76);
             groupBoxTask_MVN.Name = "groupBoxTask_MVN";
@@ -126,6 +129,7 @@
             // 
             // groupBoxIn_MVN
             // 
+            groupBoxIn_MVN.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
             groupBoxIn_MVN.Controls.Add(dataGridViewIn_MVN);
             groupBoxIn_MVN.Location = new Point(12, 157);
             groupBoxIn_MVN.Name = "groupBoxIn_MVN";
@@ -149,6 +153,7 @@
             // 
             // groupBoxOut_MVN
             // 
+            groupBoxOut_MVN.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             groupBoxOut_MVN.Controls.Add(dataGridViewOut_MVN);
             groupBoxOut_MVN.Location = new Point(470, 157);
             groupBoxOut_MVN.Name = "groupBoxOut_MVN";
@@ -190,6 +195,10 @@
             ((System.ComponentModel.ISupportInitialize)dataGridViewIn_MVN).EndInit();
             groupBoxOut_MVN.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)dataGridViewOut_MVN).EndInit();
+            buttonHelp_MVN.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
+            groupBoxTask_MVN.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
+            groupBoxIn_MVN.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left;
+            groupBoxOut_MVN.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
             ResumeLayout(false);
         }
         #endregion
